@@ -1,0 +1,12 @@
+
+
+1 => Create each domin model 
+2 => install package
+3 => migration and update database 
+4 => add data in department and employee Table using Sql Server
+5 => Create InterFace Dashboard in view 
+6 => Display All Employee and Department in index page
+7 => Create Page for Create Employee
+8 => Create page for Edit
+9 => Create Page for Delete
+10=> Create Page for Register and Page for Login

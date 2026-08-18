@@ -1,0 +1,98 @@
+﻿@model Dashboard.Models.Employee
+
+<h2>Create Employee</h2>
+
+<form asp-controller="Home"
+      asp-action="Create"
+      method="post">
+
+    <div asp-validation-summary="ModelOnly"
+         class="text-danger">
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="EmpName" class="form-label"></label>
+
+        <input asp-for="EmpName"
+               class="form-control" />
+
+        <span asp-validation-for="EmpName"
+              class="text-danger">
+        </span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Salary" class="form-label"></label>
+
+        <input asp-for="Salary"
+               type="number"
+               class="form-control" />
+
+        <span asp-validation-for="Salary"
+              class="text-danger">
+        </span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="CreatedDate"
+               class="form-label">
+        </label>
+
+        <input asp-for="CreatedDate"
+               type="date"
+               class="form-control" />
+
+        <span asp-validation-for="CreatedDate"
+              class="text-danger">
+        </span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="JobTitle"
+               class="form-label">
+        </label>
+
+        <input asp-for="JobTitle"
+               class="form-control" />
+
+        <span asp-validation-for="JobTitle"
+              class="text-danger">
+        </span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Departmentid"
+               class="form-label">
+            Department
+        </label>
+
+        <select asp-for="Departmentid"
+                asp-items="ViewBag.Departments"
+                class="form-select">
+
+            <option value="">
+                -- Select Department --
+            </option>
+
+        </select>
+
+        <span asp-validation-for="Departmentid"
+              class="text-danger">
+        </span>
+    </div>
+
+    <button type="submit"
+            class="btn btn-primary">
+        Create
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Back
+    </a>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}          
